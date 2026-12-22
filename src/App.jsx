@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
-import { Analytics } from '@vercel/analytics/react'
 import { Nav } from './components/Nav'
 import { Footer } from './components/Footer'
 import { MobileCta } from './components/MobileCta'
@@ -73,7 +72,6 @@ export default function App() {
       </main>
       <Footer />
       <MobileCta />
-      <Analytics />
     </div>
   )
 }
